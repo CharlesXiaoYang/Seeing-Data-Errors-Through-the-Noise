@@ -1,0 +1,215 @@
+{
+ "n": 100000,
+ "eps": 1.0986122886681098,
+ "true_error_rate": 0.05,
+ "audit": {
+  "users": 10000,
+  "seen_yes": 0.2717,
+  "estimate": 0.043399999999999994,
+  "margin": 0.01779344193797254
+ },
+ "detect": {
+  "users": 90000,
+  "p_keep": 0.13636363636363638,
+  "q_other": 0.045454545454545456,
+  "sigma": 687.3863542433759,
+  "threshold": 2062.1590627301275,
+  "rows": [
+   {
+    "code": "L8S",
+    "city": "Hamilton",
+    "allowed": true,
+    "true": 10589,
+    "seen": 5042,
+    "estimate": 10461.999999999996,
+    "decision": ""
+   },
+   {
+    "code": "L8S",
+    "city": "Toronto",
+    "allowed": false,
+    "true": 2751,
+    "seen": 4441,
+    "estimate": 3850.999999999998,
+    "decision": "REAL ERROR"
+   },
+   {
+    "code": "L8S",
+    "city": "Ottawa",
+    "allowed": false,
+    "true": 64,
+    "seen": 4128,
+    "estimate": 407.99999999999903,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "L8S",
+    "city": "Mississauga",
+    "allowed": false,
+    "true": 67,
+    "seen": 4074,
+    "estimate": -186.00000000000088,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "L8P",
+    "city": "Hamilton",
+    "allowed": true,
+    "true": 13250,
+    "seen": 5230,
+    "estimate": 12529.999999999996,
+    "decision": ""
+   },
+   {
+    "code": "L8P",
+    "city": "Toronto",
+    "allowed": false,
+    "true": 92,
+    "seen": 4189,
+    "estimate": 1078.9999999999989,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "L8P",
+    "city": "Ottawa",
+    "allowed": false,
+    "true": 96,
+    "seen": 4093,
+    "estimate": 22.999999999999087,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "L8P",
+    "city": "Mississauga",
+    "allowed": false,
+    "true": 73,
+    "seen": 4042,
+    "estimate": -538.0000000000008,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "M5V",
+    "city": "Hamilton",
+    "allowed": false,
+    "true": 189,
+    "seen": 4009,
+    "estimate": -901.0000000000008,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "M5V",
+    "city": "Toronto",
+    "allowed": true,
+    "true": 26372,
+    "seen": 6477,
+    "estimate": 26246.999999999993,
+    "decision": ""
+   },
+   {
+    "code": "M5V",
+    "city": "Ottawa",
+    "allowed": false,
+    "true": 176,
+    "seen": 4119,
+    "estimate": 308.99999999999903,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "M5V",
+    "city": "Mississauga",
+    "allowed": false,
+    "true": 190,
+    "seen": 4026,
+    "estimate": -714.0000000000008,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "M4C",
+    "city": "Hamilton",
+    "allowed": false,
+    "true": 163,
+    "seen": 4202,
+    "estimate": 1221.9999999999989,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "M4C",
+    "city": "Toronto",
+    "allowed": true,
+    "true": 22119,
+    "seen": 6073,
+    "estimate": 21802.999999999996,
+    "decision": ""
+   },
+   {
+    "code": "M4C",
+    "city": "Ottawa",
+    "allowed": false,
+    "true": 153,
+    "seen": 4082,
+    "estimate": -98.0000000000009,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "M4C",
+    "city": "Mississauga",
+    "allowed": false,
+    "true": 144,
+    "seen": 4080,
+    "estimate": -120.00000000000088,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "K1A",
+    "city": "Hamilton",
+    "allowed": false,
+    "true": 113,
+    "seen": 4098,
+    "estimate": 77.99999999999908,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "K1A",
+    "city": "Toronto",
+    "allowed": false,
+    "true": 99,
+    "seen": 4199,
+    "estimate": 1188.9999999999989,
+    "decision": "noise -> 0"
+   },
+   {
+    "code": "K1A",
+    "city": "Ottawa",
+    "allowed": true,
+    "true": 13189,
+    "seen": 5254,
+    "estimate": 12793.999999999996,
+    "decision": ""
+   },
+   {
+    "code": "K1A",
+    "city": "Mississauga",
+    "allowed": false,
+    "true": 111,
+    "seen": 4142,
+    "estimate": 561.999999999999,
+    "decision": "noise -> 0"
+   }
+  ]
+ },
+ "clean": {
+  "ignore": {
+   "misplaced": 4925.861987748085,
+   "l8s_toronto": 3744.6114286331663
+  },
+  "enforce": {
+   "misplaced": 6068.000000000001,
+   "l8s_toronto": 0.0
+  },
+  "ours": {
+   "misplaced": 2177.005747716309,
+   "l8s_toronto": 3952.581340449553
+  }
+ },
+ "l8s_toronto_true": 2751
+}

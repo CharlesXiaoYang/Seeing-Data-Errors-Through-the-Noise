@@ -1,0 +1,10 @@
+{
+ "scenario": "systematic",
+ "n": 100000,
+ "rate": 0.02,
+ "eps": 1.0,
+ "reps": 20000,
+ "fdr": 0.047683333333333335,
+ "fdr_se": 0.0014924006440726852,
+ "runs_with_false_alarm": 0.0494
+}

@@ -1,0 +1,16 @@
+=== x1_null_calibration 19:40:14
+  100000 jobs in 8s on 31 workers
+saved C:\Users\xiaoy\OneDrive\桌面\764 project\code\results\x1_null_calibration.json
+=== x2_detectability 19:40:23
+  64000 jobs in 10s on 31 workers
+saved C:\Users\xiaoy\OneDrive\桌面\764 project\code\results\x2_detectability.json
+=== x3_audit 19:40:43
+  45000 jobs in 8s on 31 workers
+saved C:\Users\xiaoy\OneDrive\桌面\764 project\code\results\x3_audit.json
+=== x4_count_table 19:40:52
+  40000 jobs in 17s on 31 workers
+saved C:\Users\xiaoy\OneDrive\桌面\764 project\code\results\x4_count_table.json
+=== x5_real_data 19:41:10
+  12000 jobs in 20s on 31 workers
+saved C:\Users\xiaoy\OneDrive\桌面\764 project\code\results\x5_real_data.json
+all done 19:41:41

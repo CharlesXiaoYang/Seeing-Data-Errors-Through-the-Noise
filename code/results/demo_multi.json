@@ -1,0 +1,36 @@
+{
+ "n": 100000,
+ "eps": 1.0986122886681098,
+ "true_error_rate": 0.087,
+ "audit_estimate": 0.07320000000000004,
+ "threshold": 2062.1590627301275,
+ "patterns": [
+  {
+   "cause": "old address database",
+   "code": "L8S",
+   "city": "Toronto",
+   "size": 3000,
+   "true": 2782,
+   "estimate": 3993.999999999998,
+   "found": true
+  },
+  {
+   "cause": "app bug",
+   "code": "K1A",
+   "city": "Gatineau",
+   "size": 2500,
+   "true": 2325,
+   "estimate": 3069.9999999999986,
+   "found": true
+  },
+  {
+   "cause": "wrong postal code",
+   "code": "M5V",
+   "city": "Hamilton",
+   "size": 1200,
+   "true": 1314,
+   "estimate": -197.00000000000088,
+   "found": false
+  }
+ ]
+}
